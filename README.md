@@ -1,4 +1,3 @@
-<img width="864" height="658" alt="Screenshot 2026-12-03 at 10 46 32 AM" src="https://github.com/user-attachments/assets/08f65052-629b-4903-b505-35c6800a6f1e" />
 # SimpleCPU
 This is a simple CPU that can follow a list of 16 instructions and perform addition, subtraction, and simple logic operations on 2-bit numbers. I made this to learn how to use gates, and it is a good project for people who have experience with hardware but not with gates to try.
 
