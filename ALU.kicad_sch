@@ -83985,7 +83985,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 90.17 -97.8602 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89585,7 +89585,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 148.59 115.4998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94387,7 +94387,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 105.41 81.2098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99540,7 +99540,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS151"
+		(property "Value" "74HC151"
 			(at 256.1433 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -123799,7 +123799,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 443.23 -979.2402 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -134587,7 +134587,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 157.48 25.3298 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -138840,7 +138840,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS157"
+		(property "Value" "74HC157"
 			(at 450.4533 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -140428,7 +140428,7 @@
 				)
 			)
 		)
-		(property "Value" "7432"
+		(property "Value" "74HC32"
 			(at 148.59 149.7898 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -145459,7 +145459,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS157"
+		(property "Value" "74HC157"
 			(at -8.0167 -232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -145470,7 +145470,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at -10.16 -213.36 0)
 			(hide yes)
 			(show_name no)
@@ -145582,7 +145582,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 95.25 140.8998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -156156,7 +156156,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 627.38 -1047.8202 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -159272,7 +159272,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 90.17 -158.8202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -160681,7 +160681,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS151"
+		(property "Value" "74HC151"
 			(at 219.3133 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -166562,7 +166562,7 @@
 				)
 			)
 		)
-		(property "Value" "7432"
+		(property "Value" "74HC32"
 			(at 66.04 321.2398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -173016,7 +173016,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at -40.64 -232.4802 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -174966,7 +174966,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS154"
+		(property "Value" "74HC154"
 			(at 1343.2633 -566.42 0)
 			(hide yes)
 			(show_name no)
@@ -174978,7 +174978,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-24_W15.24mm"
+		(property "Footprint" "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm"
 			(at 1341.12 -544.83 0)
 			(hide yes)
 			(show_name no)
@@ -183533,7 +183533,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 57.15 -80.0802 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -190656,7 +190656,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 734.06 -1191.3302 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -203584,7 +203584,7 @@
 				)
 			)
 		)
-		(property "Value" "7432"
+		(property "Value" "74HC32"
 			(at 115.57 -82.6202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -204110,7 +204110,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 474.98 -1051.6302 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -211622,7 +211622,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 701.04 -1115.1302 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -212129,7 +212129,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 1211.58 -419.1702 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -219255,7 +219255,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS161"
+		(property "Value" "74HC161"
 			(at 1293.7333 -560.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -220540,7 +220540,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 1211.58 -500.4502 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -220860,7 +220860,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 599.44 -1117.6702 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -226108,7 +226108,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 835.66 -1188.7902 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -228136,7 +228136,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 544.83 -976.7002 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -228843,7 +228843,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS154"
+		(property "Value" "74HC154"
 			(at 183.7533 -139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -228854,7 +228854,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-24_W15.24mm"
+		(property "Footprint" "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm"
 			(at 181.61 -118.11 0)
 			(hide yes)
 			(show_name no)
@@ -232689,7 +232689,7 @@
 				)
 			)
 		)
-		(property "Value" "7432"
+		(property "Value" "74HC32"
 			(at 66.04 288.2198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -233583,7 +233583,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 751.84 -1113.8602 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -235364,7 +235364,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 49.53 -203.2702 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -236927,7 +236927,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 650.24 -1116.4002 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -242968,7 +242968,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 134.62 63.4298 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -243084,7 +243084,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 576.58 -1049.0902 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -243200,7 +243200,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 66.04 222.1798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -243565,7 +243565,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 66.04 173.9198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -244501,7 +244501,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 392.43 -980.5102 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -250469,7 +250469,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS153"
+		(property "Value" "74HC153"
 			(at 525.3833 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -251180,7 +251180,7 @@
 				)
 			)
 		)
-		(property "Value" "7432"
+		(property "Value" "74HC32"
 			(at 167.64 72.3198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -253230,7 +253230,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 784.86 -1190.0602 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -259040,7 +259040,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 525.78 -1050.3602 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -259258,7 +259258,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 57.15 -141.0402 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -260466,7 +260466,7 @@
 				)
 			)
 		)
-		(property "Value" "7432"
+		(property "Value" "74HC32"
 			(at 115.57 -143.5802 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -262331,7 +262331,7 @@
 				)
 			)
 		)
-		(property "Value" "7408"
+		(property "Value" "74HC08"
 			(at 494.03 -977.9702 90)
 			(show_name no)
 			(do_not_autoplace no)
