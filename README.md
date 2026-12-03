@@ -1,3 +1,4 @@
+<img width="864" height="658" alt="Screenshot 2026-12-03 at 10 46 32 AM" src="https://github.com/user-attachments/assets/08f65052-629b-4903-b505-35c6800a6f1e" />
 # SimpleCPU
 This is a simple CPU that can follow a list of 16 instructions and perform addition, subtraction, and simple logic operations on 2-bit numbers. I made this to learn how to use gates, and it is a good project for people who have experience with hardware but not with gates to try.
 
@@ -139,7 +140,7 @@ These two outputs then go to the driver, which makes their voltage much higher. 
 It sends its output to the two coils in the latch. The +S coil is to make the latch a 1, so that pin is only fed from the pin in the driver fed by the AND gate. The +R coil is to make the latch a 0, so that pin is only fed from the pin in the driver fed by the NOT gate.
 
 ## PCB
-<img width="817" height="628" alt="Screenshot 2026-11-23 at 3 15 54 PM" src="https://github.com/user-attachments/assets/ddbb0748-0f68-4277-956c-87b4b3257385" />
+<img width="864" height="658" alt="Screenshot 2026-12-03 at 10 46 52 AM" src="https://github.com/user-attachments/assets/93c4cb12-3eb4-4606-909b-fef209779a6a" />
 
 For the PCB, wire it however you'd like. This is a picture of how I wired mine, but you'll have to figure out what works for you.
 
