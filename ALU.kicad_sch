@@ -109936,7 +109936,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "283e8c35-0d25-4a56-a21c-103ead1a00d0")
-		(property "Reference" "Device:R_Potentiometer"
+		(property "Reference" "Device:R_Potentiometer1"
 			(at 1193.8 -537.0168 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -110055,7 +110055,7 @@
 		(instances
 			(project "ALU"
 				(path "/35d667f4-92ad-4232-962b-823ec983df14"
-					(reference "Device:R_Potentiometer")
+					(reference "Device:R_Potentiometer1")
 					(unit 1)
 				)
 			)
