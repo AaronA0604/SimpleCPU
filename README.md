@@ -151,8 +151,6 @@ It is also helpful to label your LEDs so you know what they are telling you. Add
 
 ## BOM
 
-# Bill of Materials (BOM)
-
 | Item | Qty | Supplier | Cost/item | Total Cost | Link |
 |---|---:|---|---:|---:|---|
 | ICM7555IBAZ | 1 | DigiKey | $0.78 | $0.78 | [DigiKey](https://www.digikey.com/en/products/detail/renesas-electronics-corporation/ICM7555IBAZ/1063263) |
