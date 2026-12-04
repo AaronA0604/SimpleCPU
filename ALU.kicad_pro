@@ -732,7 +732,7 @@
         "uuid": "35d667f4-92ad-4232-962b-823ec983df14"
       }
     ],
-    "used_designators": "K1-257,#FLG1-10,U1-76,Q1-16,C1-4,D1-1026,#PWR1-635,R1-57,RV1,SW1-261",
+    "used_designators": "Device:R_Potentiometer1,SW1-261,RV1,R1-57,#PWR1-635,D1-1026,C1-4,Q1-16,U1-76,#FLG1-10,K1-257",
     "variants": []
   },
   "sheets": [

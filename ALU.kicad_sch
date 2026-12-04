@@ -109936,7 +109936,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "283e8c35-0d25-4a56-a21c-103ead1a00d0")
-		(property "Reference" "RV1"
+		(property "Reference" "Device:R_Potentiometer"
 			(at 1193.8 -537.0168 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109958,7 +109958,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Module:Pololu_Breakout-16_15.2x20.3mm"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical"
 			(at 1189.482 -535.94 90)
 			(hide yes)
 			(show_name no)
@@ -110055,7 +110055,7 @@
 		(instances
 			(project "ALU"
 				(path "/35d667f4-92ad-4232-962b-823ec983df14"
-					(reference "RV1")
+					(reference "Device:R_Potentiometer")
 					(unit 1)
 				)
 			)
